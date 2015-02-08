@@ -1,4 +1,6 @@
-Welcome to the p5-Devel-IPerl wiki!
+Welcome to the IPerl wiki!
+
+IPerl allows you to use [IPython](http://ipython.org/) with the [Perl programming language](http://www.perl.org/).
 
 ## List of IPerl Notebooks
 
