@@ -4,4 +4,4 @@ IPerl allows you to use [IPython](http://ipython.org/) with the [Perl programmin
 
 ## List of IPerl Notebooks
 
-- [HackaMol](http://nbviewer.ipython.org/github/demianriccardi/HackaMol/tree/master/examples/Notebooks/): computational chemistry and molecular modelling
+- [HackaMol](http://nbviewer.ipython.org/github/demianriccardi/HackaMol/tree/master/examples/JCIM-Notebooks/): computational chemistry and molecular modelling
