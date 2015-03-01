@@ -6,7 +6,7 @@ IPerl allows you to use [IPython](http://ipython.org/) with the [Perl programmin
 
 ### Projects
 
-- [HackaMol](http://nbviewer.ipython.org/github.com/demianriccardi/p5-IPerl-Notebooks/tree/master/HackaMol/): computational chemistry and molecular modelling
+- [HackaMol](http://nbviewer.ipython.org/github.com/demianriccardi/p5-IPerl-Notebooks/HackaMol/): computational chemistry and molecular modelling
 
 ### Users
 
