@@ -3,10 +3,12 @@
      You might want to try each of these in order:
 
      1. Removing the Perl IPython profile:
+
         ```shell
         rm -Rfv ~/.ipython/profile_perl
         ```
      2. Reinstalling the IPython notebook:
+
         ```shell
         sudo pip uninstall "ipython[notebook]"
         sudo pip install "ipython[notebook]" --upgrade
