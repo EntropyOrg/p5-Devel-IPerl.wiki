@@ -1,6 +1,6 @@
 Welcome to the IPerl wiki!
 
-IPerl allows you to use [Jupyter](http://jupytertr.org/) with the [Perl programming language](http://www.perl.org/).
+IPerl allows you to use [Jupyter](http://jupyter.org/) with the [Perl programming language](http://www.perl.org/).
 
 ## List of IPerl Notebooks
 
