@@ -18,8 +18,7 @@ Add yourself below! You can use an [nbviewer](http://nbviewer.ipython.org/) link
 
 You need something like this in your './.pyenv/versions/3.9.6/envs/my-jupyterlab-env/share/jupyter/kernels/perl5/kernel.json' file:-
 
-`
-
+```json
 {
     "argv": [
         "perl",
@@ -32,5 +31,4 @@ You need something like this in your './.pyenv/versions/3.9.6/envs/my-jupyterlab
     "display_name": "Perl 5.38",
     "language": "perl"
 }
-
-`
+```
