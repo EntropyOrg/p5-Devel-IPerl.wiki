@@ -14,6 +14,8 @@ Add yourself below! You can use an [nbviewer](http://nbviewer.ipython.org/) link
 
 - [Zaki Mughal](http://nbviewer.ipython.org/github/zmughal/zmughal-iperl-notebooks)
 
+## Installation tips
+
 ### kernel.json
 
 You need something like this in your './.pyenv/versions/3.9.6/envs/my-jupyterlab-env/share/jupyter/kernels/perl5/kernel.json' file:-
