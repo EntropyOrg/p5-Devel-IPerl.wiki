@@ -13,3 +13,24 @@ IPerl allows you to use [Jupyter](http://jupyter.org/) with the [Perl programmin
 Add yourself below! You can use an [nbviewer](http://nbviewer.ipython.org/) link so that the notebooks can be viewed directly in the browser.
 
 - [Zaki Mughal](http://nbviewer.ipython.org/github/zmughal/zmughal-iperl-notebooks)
+
+### kernel.json
+
+You need something like this in your './.pyenv/versions/3.9.6/envs/my-jupyterlab-env/share/jupyter/kernels/perl5/kernel.json' file:-
+
+`
+
+{
+    "argv": [
+        "perl",
+        "-MDevel::IPerl",
+        "-e",
+        "Devel::IPerl->main('{connection_file}')",
+        "kernel",
+        "{connection_file}"
+    ],
+    "display_name": "Perl 5.38",
+    "language": "perl"
+}
+
+`
