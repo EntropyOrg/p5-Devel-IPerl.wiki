@@ -37,6 +37,23 @@ You need something like this in your './.pyenv/versions/3.9.6/envs/my-jupyterlab
 
 In macOS Sonoma 14.6.1 same as above './/Library/Jupyter/kernels/iperl/kernel.json'. Also works very well in VScode.
 
+```json
+{
+    "iperl_version":"0.012",
+    "argv": [
+        "/opt/local/bin/perl5.34",
+        "-Mutf8",
+        "-Mopen qw(:std :encoding(UTF-8))",
+        "-MDevel::IPerl",
+        "-e Devel::IPerl::main",
+        "kernel",
+        "{connection_file}"
+    ],
+    "language":"perl",
+    "display_name":"IPerl 0.012"
+}
+```
+
 <img width="984" alt="Iperl_VScode_jupyter_notebook" src="https://github.com/user-attachments/assets/e5ac807c-72d4-425d-a065-177504432a71">
 
  
